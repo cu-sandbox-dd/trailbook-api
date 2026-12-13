@@ -13,3 +13,6 @@ The API then runs at http://127.0.0.1:5000. For example, open http://127.0.0.1:5
 ## Endpoints
 - GET /trails
 - GET /bookings
+
+##Contributing
+Open an issue with Issues -> New Issue, then link your PR with `Closes #`.
