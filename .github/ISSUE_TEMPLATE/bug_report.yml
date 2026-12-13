@@ -1,0 +1,25 @@
+name: Bug report
+description: Something in the Trailbook API isn't working
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body: 
+  - type: textarea
+    id: summary
+    attributes:
+      label: What went wrong?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+       - /trails
+       - /bookings
+       - /Documentation
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
